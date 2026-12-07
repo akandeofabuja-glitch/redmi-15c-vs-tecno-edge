@@ -67,7 +67,7 @@ th{background:#f2f2f2}
 <h2>How to Buy Safely in Nigeria</h2>
 <p>Buy from the Jumia Official Store or another named seller with a return policy, and check the price on the day of purchase, because Black Friday promos may end on 30 November 2026 and seller prices move. Confirm the model is the 4G version: the Redmi 15C 4G uses model number 25078RA3EA and the Infinix Hot 60i 4G uses model number X6728, while the 5G versions use different chips. Check the RAM and storage on the box before you pay — 4GB/128GB, 6GB/128GB and 8GB/256GB all exist for the Redmi 15C, and the price jumps ₦10,000 to ₦48,000 between them. If a listing is far below the prices above, treat it with suspicion, and if a listing is far above, like the ₦385,690 Hot 60i listing, ignore it and buy from a seller whose price matches the market.</p>
 
-<p class="more">More from Redmi Price Nigeria: our Redmi price guides on Supabase and Supabase Edge Functions.</p>
+<p class="more">More from Redmi Price Nigeria: our Redmi price guide on <a href="https://cloud-stack-railway-production.up.railway.app/redmi/">Railway</a>.</p>
 </body>
 </html>
 `;
